@@ -165,13 +165,11 @@ packageTargets.append(contentsOf: [
         dependencies: ["LocalLLMClientLlamaFramework"],
         exclude: ["exclude"],
         cSettings: [
-            .unsafeFlags(["-w"]),
             .define("LLAMA_BUILD_NUMBER", to: llamaBuildNumber),
             .headerSearchPath("."),
             .headerSearchPath("common")
         ],
         cxxSettings: [
-            .unsafeFlags(["-UDEBUG"]),
             .define("LLAMA_BUILD_NUMBER", to: llamaBuildNumber),
             .headerSearchPath("."),
             .headerSearchPath("common")
